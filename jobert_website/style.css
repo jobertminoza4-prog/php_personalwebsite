@@ -1,0 +1,102 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    background: #0f172a;
+    color: #e5e7eb;
+}
+
+/* Header */
+header {
+    background: linear-gradient(135deg, #020617, #1e293b);
+    text-align: center;
+    padding: 50px 20px;
+    border-bottom: 3px solid #38bdf8;
+}
+
+header h1 {
+    font-size: 2.8rem;
+    letter-spacing: 2px;
+}
+
+header p {
+    margin-top: 10px;
+    color: #94a3b8;
+}
+
+/* Nav */
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 15px;
+    background: #020617;
+}
+
+nav a {
+    color: #e5e7eb;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+/* Sections */
+section {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+h2 {
+    margin-bottom: 15px;
+    border-left: 5px solid #38bdf8;
+    padding-left: 10px;
+}
+
+/* Card Style */
+.card {
+    background: #020617;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(56, 189, 248, 0.15);
+}
+
+/* Projects */
+.projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.project-card {
+    background: #020617;
+    padding: 25px;
+    text-align: center;
+    border-radius: 10px;
+    font-weight: bold;
+    transition: 0.3s;
+    border: 1px solid #1e293b;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 20px rgba(56, 189, 248, 0.4);
+    color: #38bdf8;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #020617;
+    color: #64748b;
+}
